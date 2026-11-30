@@ -4,6 +4,7 @@ import "./globals.css";
 import NavbarWrapper from '@/components/NavbarWrapper';
 import FooterWrapper from '@/components/FooterWrapper';
 import { cn } from "@/lib/utils";
+import { Analytics } from '@vercel/analytics/next';
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
@@ -81,6 +82,7 @@ export default function RootLayout({
         <NavbarWrapper />
         {children}
         <FooterWrapper />
+        <Analytics />
       </body>
     </html>
   );
